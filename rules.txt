@@ -2,6 +2,7 @@
 #
 # 黑名单：这些目录默认删除
 # 白名单：这些目录保留；只保留通向白名单的上级目录，其他兄弟文件删除
+# 任意文件夹：目录名包含这些文字（任意层级）就保留；例如 JKSV
 # 更具体的路径优先；同一路径同时出现在黑/白名单时白名单优先
 #
 # 默认动作是：删除白名单之外的全部内容。
@@ -10,9 +11,6 @@
 #
 # 后台管理面板会修改这个文件；app 每次开始整合包更新前重新读取。
 
-
 whitelist=\emuMMC\
 whitelist=\Nintendo\
-whitelist=\JKSV\
-whitelist=\config\JKSV\
-whitelist=\switch\JKSV\
+contains=JKSV
