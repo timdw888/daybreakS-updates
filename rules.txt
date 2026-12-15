@@ -1,9 +1,16 @@
 # daybreakS 清理时保留的规则（不区分大小写）
+#
 # root=目录名：只匹配 SD 卡根目录下的目录，整个目录保留
 # contains=文字：匹配 SD 卡任意层级目录名中包含该文字的目录，目录及其上级目录保留
+# path=相对路径：保留这个文件或文件夹（可写到多层），其上级目录只保留这条路径
 #
+# 在线升级自身的文件始终会被保留（下面三项是必需的）；
 # 后台管理面板会修改这个文件；app 每次开始整合包更新前重新读取。
 
 root=emuMMC
 root=Nintendo
 contains=JKSV
+
+path=switch/daybreakS.nro
+path=config/daybreakS
+path=atmosphere/pkgVersion.ini
