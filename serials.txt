@@ -1,0 +1,4 @@
+# daybreakS authorized machine serial SHA-256 hashes
+# Raw serial numbers are kept on the NAS and are not published here.
+# The app reads setsysGetSerialNumber(), normalizes it, hashes it, and compares.
+
