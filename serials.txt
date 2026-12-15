@@ -1,5 +1,6 @@
-# daybreakS authorized machine serial / device ID SHA-256 hashes
-# Raw serial numbers and device IDs are kept on the NAS and are not published here.
+# daybreakS authorized machine device ID SHA-256 hashes
+# Raw device IDs are kept on the NAS and are not published here.
 # Each line is <sha256> or <sha256>|YYYY-MM-DD (expires at end of that day).
 # A line without a date is permanent.
 
+72ece055a794b8146b140c9ace0a8214b960235fffaf86f109229668fb24c3b8
