@@ -11,6 +11,8 @@
 #
 # 后台管理面板会修改这个文件；app 每次开始整合包更新前重新读取。
 
+
 whitelist=\emuMMC\
 whitelist=\Nintendo\
+
 contains=JKSV
