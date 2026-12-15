@@ -3,4 +3,3 @@
 # Each line is <sha256> or <sha256>|YYYY-MM-DD (expires at end of that day).
 # A line without a date is permanent.
 
-ea11db7eeb518e51e798dd2531b3a3eeafeead501b51f7362eeadd14afb57cfe|2030-01-01
