@@ -1,14 +1,15 @@
 升级前必看说明文件
 
-- 更新会保留后台白名单中配置的目录；当前默认白名单包含 emuMMC、Nintendo。
+- 默认删除内存卡全部文件；后台白名单中填写的文件或文件夹会保留。
 
-- 内存卡任意层级目录名包含 JKSV 的文件夹也会保留；白名单只保留目录本身和通向它的上级目录，其他文件会删除。
+- 当前白名单：emuMMC、Nintendo、atmosphere/automatic_backups、switch、atmosphere/contents；任意层级目录名包含 JKSV 的文件夹也会保留。
 
-- 在线升级程序自身也会保留：switch/daybreakS.nro、config/daybreakS 和 atmosphere/pkgVersion.ini。
+- 黑名单用来额外删除白名单内的个别文件或文件夹，黑名单优先；单段黑名单（例如 0100000000000000）按任意层级同名匹配，但不会删除 Nintendo/save、Nintendo/saveMeta 下的存档；要删存档请写完整路径。
 
-- 除上述内容外，其余文件/文件夹会被删除，然后替换为新整合包自带的文件。
+- 在线升级程序自身、package3、stratosphere.romfs、exosphere.ini 和 atmosphere/hosts 会保留。
 
-- 更新完成后，请重新安装需要的移植游戏、MOD、amiibo 和游戏补丁；原有游戏存档和游戏本体不会丢失。
+- 除上述保留内容和黑名单命中的内容外，其余文件/文件夹会被删除，然后替换为新整合包自带的文件。
+
+- 更新完成后，请重新安装需要的移植游戏、MOD、amiibo 和游戏补丁；存档默认保留，但黑名单中明确填写的文件或文件夹会被删除。
 
 - 更新前请确认已经备份，更新过程中请勿关闭电源。
-
