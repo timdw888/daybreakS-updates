@@ -139,8 +139,8 @@ blacklist=/420000000000000B/
 
 whitelist=\emuMMC\
 whitelist=\Nintendo\
-whitelist=\switch\iptv-player\
-whitelist=\switch\SlideShow\
+whitelist=\atmosphere\automatic_backups\
+whitelist=\switch\
 whitelist=\atmosphere\contents\
 
 contains=JKSV
